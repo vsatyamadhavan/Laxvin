@@ -255,8 +255,6 @@
   .c-item .ic{flex:0 0 44px;height:44px;border-radius:12px;background:rgba(42,154,31,.2);display:grid;place-items:center}
   .c-item small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pn-accent);font-weight:600}
   .c-item div{color:var(--pn-chip);font-size:15.5px;line-height:1.55}
-  .engage{margin-top:40px;font-size:13.5px;color:var(--pn-muted);border-top:1px solid var(--pn-line);padding-top:24px}
-  .engage b{color:var(--pn-head)}
 
   /* Footer */
   footer{border-top:1px solid var(--pn-line);background:var(--pn-foot);color:var(--pn-muted);padding:56px 0 28px;font-size:14px}
@@ -306,6 +304,23 @@
     .hero::before{background:linear-gradient(90deg,rgba(6,15,41,.9),rgba(8,21,55,.75))}
     .nav .logo img{height:38px}
   }
+
+  /* Services: featured full-width card (Pre-construction Advisory) */
+  .svc-feature{grid-column:1/-1;background:linear-gradient(135deg,var(--pn-a),var(--pn-b));border-color:var(--pn-line)}
+  .svc-feature .svc-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto 1fr;column-gap:48px;padding:44px}
+  .svc-feature .svc-body>*{grid-column:1}
+  .svc-feature h3{color:var(--pn-head);font-size:clamp(24px,2.4vw,30px)}
+  .svc-feature .svc-body>p{color:var(--pn-text);font-size:16px}
+  .svc-feature .svc-link{align-self:end;justify-self:start;color:var(--pn-accent);border-color:var(--pn-line)}
+  .svc-feature .svc-link:focus-visible{outline-color:var(--pn-accent)}
+  .svc-scope{grid-column:2!important;grid-row:1/-1;align-self:center;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .svc-scope li{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:12px;background:var(--pn-tint);border:1px solid var(--pn-line);color:var(--pn-chip);font-size:15px;line-height:1.45}
+  .svc-scope svg{flex:0 0 20px;stroke:var(--pn-em);margin-top:1px}
+  @media (max-width:960px){
+    .svc-feature .svc-body{grid-template-columns:1fr;grid-template-rows:none;padding:32px 28px 26px}
+    .svc-scope{grid-column:1!important;grid-row:auto;margin-bottom:22px}
+  }
+  @media (max-width:640px){.svc-scope{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -384,9 +399,24 @@
     <div class="sec-head reveal">
       <span class="eyebrow">02 · Our Core Services</span>
       <h2>Project management and cost management, end to end</h2>
-      <p>From the first estimate to final account and handover, we help clients keep cost, time and delivery under control.</p>
+      <p>From feasibility and the first estimate to final account and handover, we help clients keep cost, time and delivery under control.</p>
     </div>
     <div class="svc-grid">
+      <article class="svc svc-feature reveal">
+        <div class="svc-body">
+          <h3>Pre-construction Advisory</h3>
+          <p>The decisions made before construction starts lock in most of a project’s cost and risk. We help clients test feasibility, set a realistic budget, review the design and plan procurement and approvals, so the project starts on solid ground.</p>
+          <ul class="svc-scope">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Project feasibility and development planning</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Preliminary cost estimates</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Design reviews and coordination</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Budget validation</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Procurement strategy</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg><span>Statutory approval and permitting coordination</span></li>
+          </ul>
+          <a class="svc-link" href="services/pre-construction-advisory.html">Explore Pre-construction Advisory <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
       <article class="svc reveal">
         <a class="svc-media" href="services/project-management-pmc.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/project-management-pmc.jpg" alt="" loading="lazy" decoding="async"></a>
         <div class="svc-body">
@@ -406,9 +436,9 @@
       <article class="svc reveal">
         <a class="svc-media" href="services/design-management.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/design-management.jpg" alt="" loading="lazy" decoding="async"></a>
         <div class="svc-body">
-          <h3>Design Management &amp; Value Engineering</h3>
+          <h3>Design Management</h3>
           <p>Coordinating design development so that every design decision delivers value.</p>
-          <a class="svc-link" href="services/design-management.html">Learn More<span class="sr"> about Design Management &amp; Value Engineering</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="svc-link" href="services/design-management.html">Learn More<span class="sr"> about Design Management</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </article>
       <article class="svc reveal">
@@ -598,7 +628,6 @@
         </a>
       </div>
     </div>
-    <p class="engage"><b>Engagement note:</b> Services are provided under a mutually agreed scope, deliverables, programme, fee and contractual terms. Any statutory, design, certification, supervision or execution responsibility will be undertaken only where expressly included in the appointment and supported by appropriate professional capability.</p>
   </div>
 </section>
 
@@ -612,7 +641,7 @@
       </div>
       <div>
         <h4>Services</h4>
-        <ul><li><a href="services/project-management-pmc.html">Project Management &amp; PMC</a></li><li><a href="services/cost-management.html">Cost Management</a></li><li><a href="services/design-management.html">Design Management &amp; Value Engineering</a></li><li><a href="services/pmo-project-governance.html">PMO &amp; Project Governance</a></li><li><a href="services/project-controls.html">Project Controls</a></li><li><a href="services/contract-management.html">Contract Management</a></li></ul>
+        <ul><li><a href="services/pre-construction-advisory.html">Pre-construction Advisory</a></li><li><a href="services/project-management-pmc.html">Project Management &amp; PMC</a></li><li><a href="services/cost-management.html">Cost Management</a></li><li><a href="services/design-management.html">Design Management</a></li><li><a href="services/pmo-project-governance.html">PMO &amp; Project Governance</a></li><li><a href="services/project-controls.html">Project Controls</a></li><li><a href="services/contract-management.html">Contract Management</a></li></ul>
       </div>
       <div>
         <h4>Company</h4>
