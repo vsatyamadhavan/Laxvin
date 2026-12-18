@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LAXVIN Projects LLP | Cost Management · Project Management · Project Controls</title>
-<meta name="claude:search" content="A one-page corporate website for a project management and cost management consultancy. Visitors read about its core services, the sectors it serves, its six-step delivery approach and how it works, and find its office address, email and phone. Navy, green and gold, in light and dark modes with a toggle in the header. Similar to a consulting firm's landing page or company profile site.">
 <meta name="description" content="LAXVIN Projects LLP provides professional project management and cost management consulting services across data centres, residential, commercial and industrial projects. Based in Hyderabad, India.">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
 <script>try{var t=localStorage.getItem("laxvin-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,10 +16,10 @@
     --navy:#0d2052; --navy-2:#13306f; --navy-deep:#081537;
     --blue:#0a56b8; --green:#2a9a1f; --gold:#d39b12;
     /* light value first, dark value second */
-    --bg:light-dark(#ffffff,#070f24);
-    --bg-alt:light-dark(#f4f7fb,#0b1631);
-    --surface:light-dark(#ffffff,#101d3e);
-    --line:light-dark(#e3e8ef,#23345c);
+    --bg:light-dark(#eef1f5,#070f24);
+    --bg-alt:light-dark(#e5eaf1,#0b1631);
+    --surface:light-dark(#f8f9fb,#101d3e);
+    --line:light-dark(#d3dae4,#23345c);
     --head:light-dark(#0d2052,#f2f5fb);
     --ink:light-dark(#1d2838,#e3e9f4);
     --text:light-dark(#344156,#c3cde0);
@@ -32,9 +31,26 @@
     --blue-soft:light-dark(#e6effb,rgba(10,86,184,.25));
     --gold-soft:light-dark(#fbf3df,rgba(211,155,18,.16));
     --chip-ink:light-dark(#1f6e16,#a6e398);
-    --note-bg:light-dark(#fffaf0,rgba(211,155,18,.08));
-    --header-bg:light-dark(rgba(255,255,255,.96),rgba(7,15,36,.92));
-    --shadow-c:light-dark(rgba(13,32,82,.08),rgba(0,0,0,.35));
+    --note-bg:light-dark(#f5efe2,rgba(211,155,18,.08));
+    --header-bg:light-dark(rgba(238,241,245,.95),rgba(7,15,36,.92));
+    --shadow-c:light-dark(rgba(13,32,82,.10),rgba(0,0,0,.35));
+    /* "panel" sections (hero, sectors, contact, footer): navy in dark, soft tint in light */
+    --pn-a:light-dark(#dfe6f0,#081537);
+    --pn-b:light-dark(#e8edf4,#0d2052);
+    --pn-c:light-dark(#dde5f0,#13306f);
+    --pn-solid:light-dark(#e2e8f1,#0d2052);
+    --pn-foot:light-dark(#e2e7ee,#060f29);
+    --pn-head:light-dark(#0d2052,#ffffff);
+    --pn-text:light-dark(#344156,#c4cee0);
+    --pn-muted:light-dark(#5b6778,#aab7cf);
+    --pn-chip:light-dark(#1d2838,#dfe6f3);
+    --pn-accent:light-dark(#1f7a16,#9fd895);
+    --pn-em:light-dark(#2a9a1f,#7fd36f);
+    --pn-tint:light-dark(rgba(248,249,251,.8),rgba(255,255,255,.05));
+    --pn-tint-2:light-dark(#f8f9fb,rgba(255,255,255,.09));
+    --pn-chip-bg:light-dark(rgba(13,32,82,.06),rgba(255,255,255,.08));
+    --pn-line:light-dark(rgba(13,32,82,.12),rgba(255,255,255,.14));
+    --pn-grid:light-dark(rgba(13,32,82,.05),rgba(255,255,255,.04));
     --radius:14px; --shadow:0 10px 30px var(--shadow-c);
     --maxw:1180px;
   }
@@ -49,16 +65,15 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
   section{padding:96px 0}
   .alt{background:var(--bg-alt)}
-  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green-ink)}
-  .eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--green-ink)}
   .sec-head{max-width:760px;margin-bottom:48px}
-  .sec-head h2{font-size:clamp(28px,3.4vw,40px);font-weight:900;margin:12px 0 14px}
+  .sec-head h2{font-size:clamp(26px,3vw,36px);font-weight:700;letter-spacing:-.01em;margin:8px 0 14px}
   .sec-head p{color:var(--muted);font-size:17px}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:.2s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
   .btn-primary{background:var(--green);color:#fff}
   .btn-primary:hover{background:#238517;transform:translateY(-1px)}
-  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
-  .btn-ghost:hover{background:rgba(255,255,255,.08);border-color:#fff}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
 
   /* Header */
   header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:.2s}
@@ -86,133 +101,172 @@
   .menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px}
   .menu-toggle span{display:block;width:24px;height:2px;background:var(--head);margin:5px 0;transition:.2s}
 
-  /* Hero */
-  .hero{position:relative;background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-2) 100%);color:#fff;padding:110px 0 120px;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to right,transparent,#000 60%)}
-  .hero::after{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;border:2px solid rgba(42,154,31,.35);box-shadow:inset 0 0 0 60px rgba(10,86,184,.06)}
-  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+  /* Hero: photo banner, dark overlay, white text in both themes */
+  .hero{position:relative;color:#fff;padding:140px 0 150px;overflow:hidden;min-height:min(88vh,760px);display:flex;align-items:center;background:#081537 url("assets/images/hero/hero-data-centre.jpg") center/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,15,41,.92) 0%,rgba(8,21,55,.82) 38%,rgba(8,21,55,.45) 70%,rgba(8,21,55,.25) 100%),linear-gradient(0deg,rgba(6,15,41,.55),transparent 40%)}
+  .hero .wrap{position:relative;z-index:1;width:100%}
+  .hero .copy{max-width:660px}
   .hero .eyebrow{color:#9fd895}
-  .hero h1{color:#fff;font-size:clamp(36px,5vw,60px);font-weight:900;margin:18px 0 20px;letter-spacing:-.01em}
+  .hero h1{color:#fff;font-size:clamp(34px,4.6vw,56px);font-weight:700;margin:16px 0 22px;letter-spacing:-.015em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
   .hero h1 em{font-style:normal;color:#7fd36f}
-  .hero p.lead{font-size:18.5px;color:#c9d3e6;max-width:600px}
-  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-  .pillars{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
-  .pillars span{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#e6ecf7}
-  .assurance{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:30px;backdrop-filter:blur(6px)}
-  .assurance h3{color:#fff;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
-  .assurance > p{color:#aab7cf;font-size:14px;margin-bottom:22px}
-  .a-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(255,255,255,.1)}
-  .a-row .ic{flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center}
-  .a-row h4{color:#fff;font-size:16px;margin-bottom:2px}
-  .a-row p{color:#b9c4d9;font-size:14px;line-height:1.5}
+  .hero p.lead{font-size:clamp(17px,1.6vw,19.5px);color:#dbe3f1;max-width:600px}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+  .c-item .ic svg{stroke:var(--green-ink)}
 
   /* About */
   .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
   .about-grid .text p{margin-bottom:16px;color:var(--text);font-size:16.5px}
-  .vm{display:grid;gap:18px}
-  .vm .card{padding:26px 28px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}
-  .vm .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--green)}
-  .vm .card.mission::before{background:var(--blue)}
-  .vm h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
-  .vm p{color:var(--text)}
-  .principles{margin-top:64px}
-  .principles h3{font-size:22px;margin-bottom:22px}
-  .p-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-  .p-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
-  .p-item .n{font-family:Lato;font-weight:900;color:var(--gold);font-size:14px;letter-spacing:.1em}
-  .p-item p{margin-top:8px;font-size:15px;color:var(--text);line-height:1.5}
+  .about-grid.solo{grid-template-columns:1fr}
+  .about-grid.solo .text{max-width:860px}
+  .vm{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .vm h3{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .vm p{color:var(--muted);font-size:14.5px;line-height:1.6}
+  @media (max-width:640px){.vm{grid-template-columns:1fr;gap:22px}}
+  .principles{margin-top:64px;background:var(--pn-solid);color:var(--pn-head);border:1px solid var(--pn-line);border-radius:6px;padding:40px 40px 44px}
+  .principles h3{color:var(--pn-head);font-size:20px;font-weight:700;margin-bottom:26px}
+  .p-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .p-item{padding:4px 26px;border-left:1px solid var(--pn-line)}
+  .p-item:first-child{padding-left:0;border-left:0}
+  .p-item p{margin:0;font-size:15.5px;color:var(--pn-chip);line-height:1.55}
 
-  /* Services */
-  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  .svc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px 30px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s}
+  /* Services: visual cards */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .svc{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
   .svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px var(--shadow-c)}
-  .svc:nth-child(3n+1) .ic{background:var(--green-soft)} .svc:nth-child(3n+1) .ic svg{stroke:var(--green-ink)}
-  .svc:nth-child(3n+2) .ic{background:var(--blue-soft)} .svc:nth-child(3n+2) .ic svg{stroke:var(--blue-ink)}
-  .svc:nth-child(3n) .ic{background:var(--gold-soft)} .svc:nth-child(3n) .ic svg{stroke:var(--gold-ink)}
-  .svc .ic{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;margin-bottom:20px}
-  .svc h3{font-size:21px;margin-bottom:10px}
-  .svc > p{color:var(--muted);font-size:15px;margin-bottom:20px}
-  .ticks{list-style:none;display:grid;gap:9px;border-top:1px solid var(--line);padding-top:20px}
-  .ticks li{position:relative;padding-left:26px;font-size:14.5px;color:var(--text);line-height:1.5}
-  .ticks li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%232a9a1f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-
+  .svc-media{display:block;aspect-ratio:16/10;overflow:hidden;position:relative;background:var(--bg-alt)}
+  .svc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,21,55,.45))}
+  .svc-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .svc:hover .svc-media img{transform:scale(1.05)}
+  .svc-body{position:relative;padding:26px 28px 26px;display:flex;flex-direction:column;flex:1}
+  .svc h3{font-size:20px;margin:0 0 10px}
+  .svc-body > p{color:var(--muted);font-size:15px;margin-bottom:22px}
+  .svc-link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--green-ink);padding-top:16px;border-top:1px solid var(--line)}
+  .svc-link svg{transition:transform .2s}
+  .svc-link:hover svg,.svc-link:focus-visible svg{transform:translateX(4px)}
+  .svc-link:focus-visible{outline:2px solid var(--green-ink);outline-offset:4px;border-radius:4px}
+  .svc-link::after{content:"";position:absolute;inset:0}
+  .svc{position:relative}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   /* Sectors */
-  .sectors{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .sectors{background:var(--pn-solid);color:var(--pn-head);position:relative;overflow:hidden}
   .sectors::after{content:"";position:absolute;left:-200px;bottom:-260px;width:560px;height:560px;border-radius:50%;border:2px solid rgba(10,86,184,.5)}
-  .sectors .sec-head h2{color:#fff}
-  .sectors .sec-head p{color:#b6c2d9}
-  .sectors .eyebrow{color:#9fd895}
-  .sector-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative;z-index:1}
-  .sector:first-child{background:linear-gradient(160deg,rgba(42,154,31,.22),rgba(10,86,184,.18));border-color:rgba(127,211,111,.35)}
-  .region{position:relative;z-index:1;margin-top:22px;display:flex;gap:14px;align-items:center;padding:20px 24px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#9fd895}
+  .sectors .sec-head h2{color:var(--pn-head)}
+  .sectors .sec-head p{color:var(--pn-text)}
+  .sectors .eyebrow{color:var(--pn-accent)}
+  .region{position:relative;z-index:1;margin-top:22px;display:flex;gap:14px;align-items:center;padding:20px 24px;border-radius:14px;background:var(--pn-tint);border:1px solid var(--pn-line);color:var(--pn-accent)}
   .region svg{flex:none}
-  .region p{color:#c4cee0;font-size:15px}
-  .region b{color:#fff}
-  .sector{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:32px 28px;background:rgba(255,255,255,.04)}
-  .sector.feature{background:linear-gradient(160deg,rgba(42,154,31,.22),rgba(10,86,184,.18));border-color:rgba(127,211,111,.35)}
-  .sector .tag{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-  .sector h3{color:#fff;font-size:22px;margin:10px 0 12px}
-  .sector p{color:#c4cee0;font-size:15px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-  .chips span{font-size:12.5px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.08);color:#dfe6f3}
+  .region p{color:var(--pn-text);font-size:15px}
+  .region b{color:var(--pn-head)}
+  .sector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;position:relative;z-index:1}
+  .sector{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:16/10;min-height:320px;display:flex;align-items:flex-end;background:#081537;box-shadow:0 14px 36px rgba(6,15,41,.28);isolation:isolate}
+  .sector img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s ease}
+  .sector::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,15,41,0) 30%,rgba(6,15,41,.55) 60%,rgba(6,15,41,.92) 100%)}
+  .sector:hover img{transform:scale(1.05)}
+  .sector-body{padding:34px 34px 32px;max-width:560px}
+  .sector h3{color:#fff;font-size:clamp(22px,2.3vw,28px);font-weight:700;margin:0 0 8px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+  .sector p{color:#dbe3f1;font-size:15.5px;line-height:1.55}
 
   /* Approach */
-  .steps{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative;margin-top:10px}
-  .steps::before{content:"";position:absolute;top:27px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,var(--green),var(--blue))}
-  .step{text-align:center;padding:0 12px;position:relative}
-  .step .dot{width:56px;height:56px;border-radius:50%;background:var(--surface);border:2px solid var(--green);display:grid;place-items:center;margin:0 auto 18px;font-family:Lato;font-weight:900;color:var(--head);font-size:18px;position:relative;z-index:1;box-shadow:0 0 0 6px var(--bg-alt)}
-  .step:nth-child(n+4) .dot{border-color:var(--blue)}
-  .step h4{font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
-  .step p{font-size:14px;color:var(--muted);line-height:1.55}
+  .flow{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:10px}
+  .flow-step{--c:var(--green);display:flex;flex-direction:column}
+  .flow-step:nth-child(2){--c:#239053}
+  .flow-step:nth-child(3){--c:#178080}
+  .flow-step:nth-child(4){--c:#0f6aa0}
+  .flow-step:nth-child(5){--c:var(--blue)}
+  .flow-step:nth-child(6){--c:var(--navy-2)}
+  .flow-head{position:relative;height:96px;margin-right:-14px;padding:0 30px 0 34px;display:flex;align-items:center;justify-content:space-between;color:#fff;background:var(--c);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%);filter:drop-shadow(0 6px 10px rgba(13,32,82,.18))}
+  .flow-step:first-child .flow-head{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%);border-radius:14px 0 0 14px;padding-left:24px}
+  .flow-step:last-child .flow-head{margin-right:0}
+  .flow-ic{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
+  .flow-n{font-family:Lato;font-weight:900;font-size:26px;opacity:.9;letter-spacing:.02em}
+  .flow-step h4{font-size:15.5px;line-height:1.3;margin:22px 18px 8px 4px;padding-top:12px;border-top:3px solid var(--c);width:fit-content}
+  .flow-step p{font-size:14px;color:var(--muted);line-height:1.55;margin:0 18px 0 4px}
+  @media (max-width:1080px){
+    .flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}
+    .flow-step:nth-child(3) .flow-head{margin-right:0}
+  }
+  @media (max-width:640px){
+    .flow{grid-template-columns:1fr;row-gap:0}
+    .flow-step{display:grid;grid-template-columns:64px 1fr;column-gap:18px;position:relative;padding-bottom:26px}
+    .flow-step:not(:last-child)::before{content:"";position:absolute;left:31px;top:64px;bottom:0;width:2px;background:var(--c);opacity:.5}
+    .flow-head,.flow-step:first-child .flow-head{grid-row:1/3;width:64px;height:64px;margin:0;padding:0;justify-content:center;border-radius:18px;clip-path:none}
+    .flow-n{display:none}
+    .flow-step h4{margin:4px 0 6px;padding-top:0;border-top:0}
+    .flow-step p{margin:0}
+  }
   .ipa{margin-top:64px;background:var(--surface);border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;grid-template-columns:.9fr repeat(3,1fr);overflow:hidden}
-  .ipa .lbl{background:var(--navy);color:#fff;padding:32px 30px;display:flex;flex-direction:column;justify-content:center}
-  .ipa .lbl h3{color:#fff;font-size:20px}
-  .ipa .lbl p{color:#b6c2d9;font-size:14px;margin-top:8px}
+  .ipa .lbl{background:var(--pn-solid);color:var(--pn-head);padding:32px 30px;display:flex;flex-direction:column;justify-content:center}
+  .ipa .lbl h3{color:var(--pn-head);font-size:20px}
+  .ipa .lbl p{color:var(--pn-text);font-size:14px;margin-top:8px}
   .ipa .col{padding:32px 28px;border-left:1px solid var(--line)}
   .ipa .col h4{font-size:14px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:10px}
   .ipa .col h4 i{width:10px;height:10px;border-radius:3px;display:inline-block}
   .ipa .col p{color:var(--text);font-size:15px}
 
-  /* How we work */
-  .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .how{border-top:3px solid var(--green);background:var(--surface);border-radius:0 0 var(--radius) var(--radius);padding:28px 26px;box-shadow:var(--shadow)}
-  .how:nth-child(2){border-color:var(--blue)}
-  .how:nth-child(3){border-color:var(--gold)}
-  .how h3{font-size:18px;margin-bottom:10px}
-  .how p{color:var(--text);font-size:15px}
-  .why{margin-top:56px;display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
-  .why h3{font-size:clamp(26px,3vw,34px);font-weight:900}
-  .why .intro p{color:var(--muted);margin-top:12px}
-  .why-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .why-list div{display:flex;gap:14px;align-items:flex-start;padding:18px 18px;background:var(--bg-alt);border-radius:12px;font-size:15px;color:var(--text);line-height:1.5}
-  .why-list svg{stroke:var(--green-ink)}
-  .why-list svg{flex:0 0 22px;margin-top:1px}
-
+  /* Why LAXVIN */
+  .val-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+  .val{--c:var(--green-ink);--s:var(--green-soft);background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 24px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+  .val:hover{transform:translateY(-4px);box-shadow:0 18px 40px var(--shadow-c)}
+  .val:nth-child(2),.val:nth-child(5){--c:var(--blue-ink);--s:var(--blue-soft)}
+  .val:nth-child(3){--c:var(--gold-ink);--s:var(--gold-soft)}
+  .val-bg{position:absolute;right:-18px;bottom:-14px;width:190px;height:auto;color:var(--c);opacity:var(--vbo);pointer-events:none;transition:opacity .4s ease}
+  .val > :not(.val-bg){position:relative;z-index:1}
+  .val:hover .val-bg{opacity:var(--vbo-h)}
+  :root{--vbo:.26;--vbo-h:.4}
+  :root[data-theme=dark]{--vbo:.11;--vbo-h:.2}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--vbo:.11;--vbo-h:.2}}
+  .val-bg *{transform-box:fill-box;transition:transform .6s cubic-bezier(.3,.7,.3,1),stroke-dashoffset .8s ease,opacity .6s ease}
+  .val-bg .r1,.val-bg .r2,.val-bg .r3{transform-origin:center}
+  .val:hover .val-bg .r1{transform:translate(7px,5px)}
+  .val:hover .val-bg .r2{transform:translate(-7px,5px)}
+  .val:hover .val-bg .r3{transform:translate(0,-8px)}
+  .val-bg .b{transform-origin:bottom;transform:scaleY(.7)}
+  .val-bg .b2{transition-delay:.05s}.val-bg .b3{transition-delay:.1s}.val-bg .b4{transition-delay:.15s}
+  .val:hover .val-bg .b{transform:scaleY(1)}
+  .val-bg .trend,.val-bg .tick{stroke-dasharray:1;stroke-dashoffset:1}
+  .val:hover .val-bg .trend,.val:hover .val-bg .tick{stroke-dashoffset:0;transition-delay:.15s}
+  .val-bg .w{transform-origin:center;opacity:.6}
+  .val:hover .val-bg .w{transform:scale(1.12);opacity:.25}
+  .val-bg .g{transform-origin:left;transform:scaleX(.55)}
+  .val-bg .g2{transition-delay:.06s}.val-bg .g3{transition-delay:.12s}.val-bg .g4{transition-delay:.18s}
+  .val:hover .val-bg .g{transform:scaleX(1)}
+  .val:hover .val-bg .now{transform:translateX(26px)}
+  .val-bg .n{transform-origin:center}
+  .val:hover .val-bg .n{animation:val-pulse 1.4s ease-in-out infinite}
+  .val:hover .val-bg .n1{animation-delay:.15s}.val:hover .val-bg .n2{animation-delay:.3s}.val:hover .val-bg .n3{animation-delay:.45s}.val:hover .val-bg .n4{animation-delay:.6s}
+  @keyframes val-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+  @media (prefers-reduced-motion:reduce){.val-bg *{transition:none!important;animation:none!important}}
+  .val-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+  .val-ic{width:54px;height:54px;border-radius:14px;background:var(--s);color:var(--c);display:grid;place-items:center}
+  .val h3{font-size:18px;margin-bottom:10px}
+  .val p{color:var(--text);font-size:14.5px;line-height:1.6}
+  @media (max-width:1080px){.val-grid{grid-template-columns:repeat(6,1fr)}.val{grid-column:span 2}.val:nth-child(4){grid-column:2/span 2}}
+  @media (max-width:760px){.val-grid{grid-template-columns:1fr 1fr}.val,.val:nth-child(4){grid-column:auto}.val:nth-child(5){grid-column:1/-1}}
+  @media (max-width:520px){.val-grid{grid-template-columns:1fr}.val:nth-child(5){grid-column:auto}}
   /* Contact */
-  .contact{background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff}
-  .contact .sec-head h2{color:#fff}
-  .contact .sec-head p{color:#b6c2d9}
-  .contact .eyebrow{color:#9fd895}
+  .contact{background:linear-gradient(135deg,var(--pn-a),var(--pn-b));color:var(--pn-head)}
+  .contact .sec-head h2{color:var(--pn-head)}
+  .contact .sec-head p{color:var(--pn-text)}
+  .contact .eyebrow{color:var(--pn-accent)}
   .contact-grid{display:block}
-  .c-info{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px;align-items:stretch}
-  .c-item.big div{font-size:15px}
-  .c-item{display:flex;gap:16px;padding:22px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);transition:.2s}
-  a.c-item:hover{background:rgba(255,255,255,.09)}
+  .c-info{display:grid;grid-template-columns:1fr 1fr;max-width:760px;gap:18px;align-items:stretch}
+  .c-item{display:flex;gap:16px;padding:22px;border-radius:14px;background:var(--pn-tint);border:1px solid var(--pn-line);transition:.2s}
+  a.c-item:hover{background:var(--pn-tint-2)}
   .c-item .ic{flex:0 0 44px;height:44px;border-radius:12px;background:rgba(42,154,31,.2);display:grid;place-items:center}
-  .c-item small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fd895;font-weight:600}
-  .c-item div{color:#e8edf6;font-size:15.5px;line-height:1.55}
-  .engage{margin-top:40px;font-size:13.5px;color:#aab7cf;border-top:1px solid rgba(255,255,255,.12);padding-top:24px}
-  .engage b{color:#fff}
+  .c-item small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pn-accent);font-weight:600}
+  .c-item div{color:var(--pn-chip);font-size:15.5px;line-height:1.55}
+  .engage{margin-top:40px;font-size:13.5px;color:var(--pn-muted);border-top:1px solid var(--pn-line);padding-top:24px}
+  .engage b{color:var(--pn-head)}
 
   /* Footer */
-  footer{border-top:1px solid rgba(255,255,255,.06);background:#060f29;color:#97a5c0;padding:56px 0 28px;font-size:14px}
+  footer{border-top:1px solid var(--pn-line);background:var(--pn-foot);color:var(--pn-muted);padding:56px 0 28px;font-size:14px}
   .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
   footer img{height:48px;width:auto;margin-bottom:16px}
-  footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+  footer h4{color:var(--pn-head);font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
   footer ul{list-style:none;display:grid;gap:8px}
-  footer a:hover{color:#fff}
-  .tagline{color:var(--gold);font-style:italic;margin-top:6px}
-  .f-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
+  footer a:hover{color:var(--pn-head)}
+  .tagline{color:var(--gold-ink);font-style:italic;margin-top:6px}
+  .f-bottom{margin-top:44px;padding-top:22px;border-top:1px solid var(--pn-line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
 
   /* Reveal */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -222,9 +276,8 @@
   /* Responsive */
   @media (max-width:1080px){
     .nav ul{gap:20px}
-    .p-grid{grid-template-columns:repeat(3,1fr)}
-    .steps{grid-template-columns:repeat(3,1fr);row-gap:40px}
-    .steps::before{display:none}
+    .p-grid{grid-template-columns:repeat(3,1fr);row-gap:22px}
+    .p-item:nth-child(3n+1){padding-left:0;border-left:0}
     .ipa{grid-template-columns:1fr 1fr}
     .ipa .lbl{grid-column:1/-1}
     .ipa .col:nth-child(2){border-left:0}
@@ -237,31 +290,35 @@
     .nav ul.open{transform:none}
     .nav ul li a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--line)}
     .nav ul .btn{margin-top:14px;justify-content:center;width:100%}
-    .hero .wrap,.about-grid,.contact-grid,.why{grid-template-columns:1fr}
-    .svc-grid,.sector-grid,.how-grid{grid-template-columns:1fr 1fr}
+    .about-grid,.contact-grid{grid-template-columns:1fr}
+    .svc-grid,.sector-grid{grid-template-columns:1fr 1fr}
     .f-grid{grid-template-columns:1fr 1fr}
   }
   @media (max-width:640px){
-    .svc-grid,.sector-grid,.how-grid,.why-list,.p-grid,.f-row,.f-grid{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr 1fr}
+    .svc-grid,.sector-grid,.p-grid,.f-row,.f-grid{grid-template-columns:1fr}
+    .principles{padding:30px 24px}
+    .p-grid{row-gap:0}
+    .p-item,.p-item:nth-child(3n+1){padding:14px 0;border-left:0;border-top:1px solid var(--pn-line)}
+    .p-item:first-child{border-top:0;padding-top:0}
     .ipa{grid-template-columns:1fr}
     .ipa .col{border-left:0;border-top:1px solid var(--line)}
-    .hero{padding:80px 0 100px}
+    .hero{padding:96px 0 104px;min-height:0}
+    .hero::before{background:linear-gradient(90deg,rgba(6,15,41,.9),rgba(8,21,55,.75))}
     .nav .logo img{height:38px}
   }
 </style>
 </head>
-<body>
+<body id="top">
 
-<header id="top">
+<header>
   <div class="wrap nav">
-    <a href="#top" class="logo" aria-label="LAXVIN Projects LLP home"><img class="on-light" src="assets/laxvin-logo.png" alt="LAXVIN Projects LLP"><img class="on-dark" src="assets/laxvin-logo-light.png" alt="LAXVIN Projects LLP"></a>
+    <a href="#top" class="logo" aria-label="LAXVIN Projects LLP home"><img class="on-light" src="assets/brand/laxvin-logo.png" alt="LAXVIN Projects LLP"><img class="on-dark" src="assets/brand/laxvin-logo-light.png" alt="LAXVIN Projects LLP"></a>
     <ul id="menu">
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#sectors">Sectors</a></li>
       <li><a href="#approach">Approach</a></li>
-      <li><a href="#how">How We Work</a></li>
+      <li><a href="#why">Why LAXVIN</a></li>
       <li><a href="#contact" class="btn btn-primary">Discuss a Project</a></li>
     </ul>
     <div class="tools">
@@ -275,35 +332,18 @@
 </header>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" aria-label="Introduction">
   <div class="wrap">
-    <div>
+    <div class="copy">
       <span class="eyebrow">Project Management &amp; Cost Management Consultants</span>
       <h1>Delivering Cost Certainty.<br><em>Driving Project Excellence.</em></h1>
-      <p class="lead">Professional project management and cost management consulting services across diverse infrastructure and building sectors, from data centres and IT parks to residential, commercial and industrial projects.</p>
+      <p class="lead">Professional Project Management, Cost Management and Project Controls for complex infrastructure and building projects.</p>
       <div class="ctas">
-        <a href="#contact" class="btn btn-primary">Let’s Discuss Your Project
+        <a href="#services" class="btn btn-primary">Explore Our Services
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#services" class="btn btn-ghost">Explore Our Services</a>
+        <a href="#contact" class="btn btn-ghost">Discuss Your Project</a>
       </div>
-      <div class="pillars"><span>Cost Management</span><span>Project Management</span><span>Project Controls</span></div>
     </div>
-    <aside class="assurance" aria-label="Integrated Project Assurance">
-      <h3>Integrated Project Assurance</h3>
-      <p>One owner-side view across the three dimensions that decide project outcomes.</p>
-      <div class="a-row">
-        <div class="ic" style="background:rgba(42,154,31,.22)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fe07f" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-        <div><h4>Cost</h4><p>Budget, commitments, forecast and change</p></div>
-      </div>
-      <div class="a-row">
-        <div class="ic" style="background:rgba(10,86,184,.3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8ab8ff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <div><h4>Time</h4><p>Baseline, critical path, progress and recovery</p></div>
-      </div>
-      <div class="a-row">
-        <div class="ic" style="background:rgba(211,155,18,.22)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f0c552" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></div>
-        <div><h4>Governance</h4><p>Risk, accountability, reporting and decisions</p></div>
-      </div>
-    </aside>
   </div>
 </section>
 
@@ -311,7 +351,7 @@
 <!-- ABOUT -->
 <section id="about">
   <div class="wrap">
-    <div class="about-grid">
+    <div class="about-grid solo">
       <div class="text reveal">
         <span class="eyebrow">01 · About LAXVIN</span>
         <div class="sec-head" style="margin-bottom:22px"><h2>Commercial discipline meets structured project delivery</h2></div>
@@ -319,27 +359,21 @@
         <p>We support project owners, developers, investors and organisations in planning, managing and controlling projects across the project lifecycle. Our approach brings together commercial discipline, structured project management and reliable performance information to help clients make informed decisions and maintain control over cost, time, risk and delivery.</p>
         <p>LAXVIN is supported by specialist engineering and technical associates engaged according to project needs.</p>
       </div>
-      <div class="vm reveal">
-        <div class="card">
-          <h3>Our Vision</h3>
-          <p>To become a trusted project advisory and management consultancy recognised for excellence in cost management, project delivery and infrastructure governance.</p>
-        </div>
-        <div class="card mission">
-          <h3>Our Mission</h3>
-          <p>To provide independent, practical and value-driven professional services that help clients plan, manage, control and successfully deliver complex infrastructure projects.</p>
-        </div>
-      </div>
     </div>
 
     <div class="principles reveal">
       <h3>Our Operating Principles</h3>
       <div class="p-grid">
-        <div class="p-item"><span class="n">01</span><p>Independence and transparency in professional advice.</p></div>
-        <div class="p-item"><span class="n">02</span><p>Commercial discipline and cost consciousness.</p></div>
-        <div class="p-item"><span class="n">03</span><p>Clear accountability, reporting and governance.</p></div>
-        <div class="p-item"><span class="n">04</span><p>Collaborative engagement with client teams and project stakeholders.</p></div>
-        <div class="p-item"><span class="n">05</span><p>Practical solutions aligned with project objectives.</p></div>
+        <div class="p-item"><p>Independence and transparency in professional advice.</p></div>
+        <div class="p-item"><p>Commercial discipline and cost consciousness.</p></div>
+        <div class="p-item"><p>Clear accountability, reporting and governance.</p></div>
+        <div class="p-item"><p>Collaborative engagement with client teams and project stakeholders.</p></div>
+        <div class="p-item"><p>Practical solutions aligned with project objectives.</p></div>
       </div>
+    </div>
+    <div class="vm reveal">
+      <div><h3>Our Vision</h3><p>To become a trusted project advisory and management consultancy recognised for excellence in cost management, project delivery and infrastructure governance.</p></div>
+      <div><h3>Our Mission</h3><p>To provide independent, practical and value-driven professional services that help clients plan, manage, control and successfully deliver complex infrastructure projects.</p></div>
     </div>
   </div>
 </section>
@@ -354,76 +388,52 @@
     </div>
     <div class="svc-grid">
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
-        <h3>Project Management &amp; PMC</h3>
-        <p>Independent, owner-side project management support to coordinate project development, design, procurement and delivery.</p>
-        <ul class="ticks">
-          <li>Project initiation, feasibility and delivery strategy support</li>
-          <li>Project execution planning and stakeholder coordination</li>
-          <li>Statutory approval and permitting coordination</li>
-          <li>Consultant, contractor and interface management</li>
-          <li>Progress monitoring, risk management and issue resolution</li>
-          <li>Quality and safety governance coordination</li>
-          <li>Testing, commissioning, handover and project closeout support</li>
-        </ul>
+        <a class="svc-media" href="services/project-management-pmc.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/project-management-pmc.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>Project Management &amp; PMC</h3>
+          <p>Independent, owner-side project management to coordinate development, design, procurement and delivery.</p>
+          <a class="svc-link" href="services/project-management-pmc.html">Learn More<span class="sr"> about Project Management &amp; PMC</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-        <h3>Cost Management &amp; Cost Consulting</h3>
-        <p>Helping clients understand commercial exposure and manage cost through the project lifecycle.</p>
-        <ul class="ticks">
-          <li>BOQ preparation, scrutiny and validation</li>
-          <li>Quantity surveying, rate analysis and market assessment</li>
-          <li>Cost forecasting, cash-flow monitoring and cost reporting</li>
-          <li>Variation, change-order and claims assessment</li>
-          <li>Final account support</li>
-        </ul>
+        <a class="svc-media" href="services/cost-management.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/cost-management.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>Cost Management</h3>
+          <p>Realistic budgets, reliable estimates and active cost control, from the first estimate to final account.</p>
+          <a class="svc-link" href="services/cost-management.html">Learn More<span class="sr"> about Cost Management</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2M8 18.5h2M14 18.5h2"/></svg></div>
-        <h3>Cost Planning, Estimation &amp; Budgeting</h3>
-        <p>Establishing realistic budgets and cost plans that give clients a reliable basis for decisions.</p>
-        <ul class="ticks">
-          <li>Conceptual, preliminary and detailed cost estimates</li>
-          <li>Project budgeting and cost planning</li>
-          <li>Cost benchmarking</li>
-          <li>Civil and MEP cost management</li>
-        </ul>
+        <a class="svc-media" href="services/design-management.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/design-management.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>Design Management &amp; Value Engineering</h3>
+          <p>Coordinating design development so that every design decision delivers value.</p>
+          <a class="svc-link" href="services/design-management.html">Learn More<span class="sr"> about Design Management &amp; Value Engineering</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div>
-        <h3>PMO Setup &amp; Project Governance</h3>
-        <p>Establishing the governance and reporting disciplines that give project leadership reliable visibility of performance and emerging risks.</p>
-        <ul class="ticks">
-          <li>Enterprise PMO establishment and implementation support</li>
-          <li>Project governance frameworks, procedures and reporting calendars</li>
-          <li>Progress measurement and performance reporting</li>
-          <li>Project health checks, portfolio reporting and independent reviews</li>
-        </ul>
+        <a class="svc-media" href="services/pmo-project-governance.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/pmo-project-governance.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>PMO &amp; Project Governance</h3>
+          <p>Governance and reporting disciplines that give leadership clear visibility of performance and risk.</p>
+          <a class="svc-link" href="services/pmo-project-governance.html">Learn More<span class="sr"> about PMO &amp; Project Governance</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5" opacity=".55"/></svg></div>
-        <h3>Design Management &amp; Value Engineering</h3>
-        <p>Coordinating design development and making sure every design decision delivers value.</p>
-        <ul class="ticks">
-          <li>Pre-construction planning and design coordination</li>
-          <li>Design and interface coordination</li>
-          <li>Value engineering and cost optimisation</li>
-        </ul>
+        <a class="svc-media" href="services/project-controls.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/project-controls.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>Project Controls</h3>
+          <p>Planning, scheduling and performance measurement that keep time and cost on track.</p>
+          <a class="svc-link" href="services/project-controls.html">Learn More<span class="sr"> about Project Controls</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div>
-        <h3>Project Controls &amp; Contract Management</h3>
-        <p>Planning, scheduling and commercial controls that keep time, cost and contracts on track.</p>
-        <ul class="ticks">
-          <li>Project planning, scheduling and baseline management</li>
-          <li>Primavera P6 planning and schedule monitoring, subject to project requirements</li>
-          <li>Critical Path Method (CPM), schedule variance and delay analysis</li>
-          <li>Earned Value Management (EVM) and KPI dashboards</li>
-          <li>Risk, opportunity and change-control registers</li>
-          <li>Tender strategy, bid evaluation and commercial recommendations</li>
-          <li>Contract administration and commercial management</li>
-        </ul>
+        <a class="svc-media" href="services/contract-management.html" tabindex="-1" aria-hidden="true"><img src="assets/images/services/contract-management.jpg" alt="" loading="lazy" decoding="async"></a>
+        <div class="svc-body">
+          <h3>Contract Management</h3>
+          <p>Tendering, contract administration and change management that protect your commercial position.</p>
+          <a class="svc-link" href="services/contract-management.html">Learn More<span class="sr"> about Contract Management</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
     </div>
   </div>
@@ -434,31 +444,38 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">03 · Our Key Sectors</span>
-      <h2>Across infrastructure and building sectors</h2>
-      <p>Sectors where cost certainty, interface control and schedule discipline matter most.</p>
+      <h2>Sectors we serve</h2>
+      <p>From mission-critical data centres to homes, workplaces and factories: project and cost management for every sector where cost certainty, interface control and schedule discipline matter.</p>
     </div>
     <div class="sector-grid">
-      <div class="sector reveal">
-        <span class="tag">Sector 01</span>
-        <h3>Data Centres &amp; IT Infrastructure</h3>
-        <p>Development and expansion projects, with support across cost, coordination and controls.</p>
-        <div class="chips"><span>Civil &amp; MEP cost management</span><span>Design &amp; interface coordination</span><span>Contractor commercial management</span><span>Capacity additions</span><span>Commissioning coordination</span></div>
-      </div>
-      <div class="sector reveal">
-        <span class="tag">Sector 02</span>
-        <h3>Residential Developments</h3>
-        <p>Project management and cost management support for residential projects, from budgets and cost plans through delivery and handover.</p>
-      </div>
-      <div class="sector reveal">
-        <span class="tag">Sector 03</span>
-        <h3>Commercial Buildings &amp; IT Parks</h3>
-        <p>Commercial offices, IT parks and technology campuses, corporate buildings and fit-outs, and institutional and healthcare facilities.</p>
-      </div>
-      <div class="sector reveal">
-        <span class="tag">Sector 04</span>
-        <h3>Industrial &amp; Manufacturing Projects</h3>
-        <p>Industrial and manufacturing facilities, including refurbishment and expansion projects.</p>
-      </div>
+      <article class="sector reveal">
+        <img src="assets/images/sectors/data-centre-infrastructure.jpg" alt="" loading="lazy" decoding="async">
+        <div class="sector-body">
+          <h3>Data Centre Infrastructure</h3>
+          <p>Data centre development, MEP coordination, project controls and cost consulting.</p>
+        </div>
+      </article>
+      <article class="sector reveal">
+        <img src="assets/images/sectors/residential.jpg" alt="" loading="lazy" decoding="async">
+        <div class="sector-body">
+          <h3>Residential Projects</h3>
+          <p>High-rise residential, gated communities and integrated developments.</p>
+        </div>
+      </article>
+      <article class="sector reveal">
+        <img src="assets/images/sectors/commercial-institutional.jpg" alt="" loading="lazy" decoding="async">
+        <div class="sector-body">
+          <h3>Commercial &amp; Institutional Projects</h3>
+          <p>Office buildings, IT parks, corporate campuses and healthcare facilities.</p>
+        </div>
+      </article>
+      <article class="sector reveal">
+        <img src="assets/images/sectors/industrial-manufacturing.jpg" alt="" loading="lazy" decoding="async">
+        <div class="sector-body">
+          <h3>Industrial &amp; Manufacturing Projects</h3>
+          <p>Industrial facilities, manufacturing plants and infrastructure developments.</p>
+        </div>
+      </article>
     </div>
     <div class="region reveal">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -471,55 +488,90 @@
 <section id="approach" class="alt">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">04 · Project Delivery Approach</span>
+      <span class="eyebrow">04 · Our Project Delivery Methodology</span>
       <h2>A structured path from objectives to handover</h2>
       <p>Six stages that bring clarity at the start, control during delivery and a disciplined close.</p>
     </div>
-    <div class="steps reveal">
-      <div class="step"><div class="dot">1</div><h4>Initiate</h4><p>Understand business objectives, project requirements, scope, stakeholders, constraints and delivery priorities.</p></div>
-      <div class="step"><div class="dot">2</div><h4>Plan</h4><p>Support pre-construction planning, design coordination, cost plans, procurement strategy, baseline schedules and governance.</p></div>
-      <div class="step"><div class="dot">3</div><h4>Mobilise</h4><p>Establish roles, reporting protocols, registers, controls, review forums and communication arrangements.</p></div>
-      <div class="step"><div class="dot">4</div><h4>Monitor &amp; Control</h4><p>Track cost, schedule, progress, risks, changes, interfaces and contractor performance; highlight deviations and recovery actions.</p></div>
-      <div class="step"><div class="dot">5</div><h4>Advise &amp; Report</h4><p>Provide clear dashboards, cost reports, progress reports, risk insights and decision-support recommendations.</p></div>
-      <div class="step"><div class="dot">6</div><h4>Close Out</h4><p>Coordinate completion, commercial closeout, documentation, handover and lessons learned.</p></div>
-    </div>
+    <ol class="flow reveal" aria-label="Six-stage project delivery methodology">
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span><span class="flow-n">01</span></div>
+        <h4>Initiation &amp; Feasibility</h4>
+        <p>Define objectives, scope, stakeholders and constraints; test feasibility and delivery strategy.</p>
+      </li>
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2M8 18.5h2M14 18.5h2"/></svg></span><span class="flow-n">02</span></div>
+        <h4>Planning &amp; Budgeting</h4>
+        <p>Set cost plans, budgets, baseline schedules and the governance and reporting framework.</p>
+      </li>
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5" opacity=".55"/></svg></span><span class="flow-n">03</span></div>
+        <h4>Design &amp; Pre-construction</h4>
+        <p>Coordinate design and interfaces, apply value engineering and prepare for procurement.</p>
+      </li>
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="18" rx="2"/><path d="M9 3.5h6v3H9zM9 12l2 2 4-4M9 17.5h6"/></svg></span><span class="flow-n">04</span></div>
+        <h4>Procurement &amp; Mobilisation</h4>
+        <p>Tender strategy, bid evaluation and contract award; set up roles, registers and controls.</p>
+      </li>
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></span><span class="flow-n">05</span></div>
+        <h4>Execution Monitoring &amp; Controls</h4>
+        <p>Track cost, schedule, risk and change; flag deviations and drive recovery actions.</p>
+      </li>
+      <li class="flow-step">
+        <div class="flow-head"><span class="flow-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><span class="flow-n">06</span></div>
+        <h4>Handover &amp; Closeout</h4>
+        <p>Commissioning, final account, documentation, handover and lessons learned.</p>
+      </li>
+    </ol>
     <div class="ipa reveal">
-      <div class="lbl"><h3>Integrated Project Assurance</h3><p>Cost, time and governance managed together — never in isolation.</p></div>
-      <div class="col"><h4><i style="background:var(--green)"></i>Cost</h4><p>Budget, commitments, forecast and change</p></div>
+      <div class="lbl"><h3>Integrated Project Assurance</h3><p>Time, cost and governance managed together, never in isolation.</p></div>
       <div class="col"><h4><i style="background:var(--blue)"></i>Time</h4><p>Baseline, critical path, progress and recovery</p></div>
+      <div class="col"><h4><i style="background:var(--green)"></i>Cost</h4><p>Budget, commitments, forecast and change</p></div>
       <div class="col"><h4><i style="background:var(--gold)"></i>Governance</h4><p>Risk, accountability, reporting and decisions</p></div>
     </div>
   </div>
 </section>
 
-<!-- HOW WE WORK -->
-<section id="how">
+<!-- WHY LAXVIN -->
+<section id="why">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">05 · How We Work</span>
-      <h2>An extension of your team</h2>
-      <p>Independent advice, practical solutions and the right specialists for each assignment.</p>
+      <span class="eyebrow">05 · Why LAXVIN?</span>
+      <h2>What sets LAXVIN apart</h2>
+      <p>Five reasons clients bring us in to protect cost, time and quality on complex projects.</p>
     </div>
-    <div class="how-grid">
-      <div class="how reveal"><h3>Independent, Owner-Side Consultancy</h3><p>Our primary delivery model is independent consultancy and owner-side project management. We work as an extension of the client’s team, providing professional support, reporting and recommendations in accordance with the agreed scope and authority matrix.</p></div>
-      <div class="how reveal"><h3>Operating Model</h3><p>LAXVIN is supported by specialist associates in disciplines such as civil, structural, mechanical, electrical, fire and other project-specific areas — engaged based on the scope, programme and technical requirements of each assignment.</p></div>
-      <div class="how reveal"><h3>Selective EPC Opportunities</h3><p>EPC or execution-package opportunities may be considered selectively where scope, technical capability, qualified delivery partners, working capital, insurance and contractual risk are appropriately assessed. Independent consultancy remains our primary focus.</p></div>
-    </div>
-
-    <div class="why">
-      <div class="intro reveal">
-        <span class="eyebrow">Why LAXVIN</span>
-        <h3 style="margin-top:12px">Early visibility.<br>Actionable advice.</h3>
-        <p>We combine commercial insight with delivery and controls expertise, so issues surface early and decisions are made on reliable information.</p>
-      </div>
-      <div class="why-list reveal">
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Integrated perspective across cost, project delivery and project controls.</div>
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Independent, owner-side orientation and transparent reporting.</div>
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Clear accountability and collaborative engagement with client teams.</div>
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Flexible specialist associate model aligned to project requirements.</div>
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Practical commercial and governance focus.</div>
-        <div><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2a9a1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 10"/></svg>Emphasis on early visibility of deviations and actionable recommendations.</div>
-      </div>
+    <div class="val-grid">
+      <article class="val reveal">
+        <svg class="val-bg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="r1" cx="72" cy="70" r="42"/><circle class="r2" cx="128" cy="70" r="42"/><circle class="r3" cx="100" cy="112" r="42"/></svg>
+        <div class="val-top"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5"/><circle cx="16" cy="8" r="5"/><circle cx="12" cy="15" r="5"/></svg></span></div>
+        <h3>Integrated Project Delivery</h3>
+        <p>Cost, programme, design and controls managed as one, giving you a single, joined-up view of project performance.</p>
+      </article>
+      <article class="val reveal">
+        <svg class="val-bg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 150h170"/><rect class="b b1" x="32" y="104" width="24" height="46" rx="3"/><rect class="b b2" x="70" y="84" width="24" height="66" rx="3"/><rect class="b b3" x="108" y="62" width="24" height="88" rx="3"/><rect class="b b4" x="146" y="36" width="24" height="114" rx="3"/><path class="trend" pathLength="1" d="M34 92l38-22 38-20 40-28"/></svg>
+        <div class="val-top"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span></div>
+        <h3>Commercial &amp; Cost Discipline</h3>
+        <p>Rigorous estimating, cost control and change management that protect your budget from first estimate to final account.</p>
+      </article>
+      <article class="val reveal">
+        <svg class="val-bg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="w w1" cx="120" cy="90" r="56"/><circle class="w w2" cx="120" cy="90" r="76"/><path d="M120 40l40 15v32c0 24-17 43-40 49-23-6-40-25-40-49V55z"/><path class="tick" pathLength="1" d="M102 88l12 12 24-24"/></svg>
+        <div class="val-top"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></span></div>
+        <h3>Independent Owner-Side Advisory</h3>
+        <p>We work as an extension of your team, representing your interests with objective, independent advice and recommendations.</p>
+      </article>
+      <article class="val reveal">
+        <svg class="val-bg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 20v130"/><rect class="g g1" x="40" y="28" width="70" height="14" rx="4"/><rect class="g g2" x="70" y="54" width="80" height="14" rx="4"/><rect class="g g3" x="100" y="80" width="60" height="14" rx="4"/><rect class="g g4" x="120" y="106" width="64" height="14" rx="4"/><path class="now" d="M118 16v138" stroke-dasharray="4 6"/></svg>
+        <div class="val-top"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></span></div>
+        <h3>Transparent Project Controls</h3>
+        <p>Clear dashboards, reporting and early warning of deviations, so decisions are made on reliable information.</p>
+      </article>
+      <article class="val reveal">
+        <svg class="val-bg" viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M100 80L50 40M100 80l52-36M100 80l-56 48M100 80l60 44M50 40l102 4M44 128l116-4"/><circle class="n n0" cx="100" cy="80" r="14"/><circle class="n n1" cx="50" cy="40" r="9"/><circle class="n n2" cx="152" cy="44" r="9"/><circle class="n n3" cx="44" cy="128" r="9"/><circle class="n n4" cx="160" cy="124" r="9"/></svg>
+        <div class="val-top"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-6 6.5-6s5.9 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.2c2.6.2 4.5 2.4 5 5.3"/></svg></span></div>
+        <h3>Flexible Specialist Expertise</h3>
+        <p>Specialist associates in civil, structural, MEP, fire and other disciplines, engaged to match the scope of each assignment.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -536,10 +588,6 @@
     </div>
     <div class="contact-grid">
       <div class="c-info reveal">
-        <a class="c-item big" href="https://www.google.com/maps/search/?api=1&query=Chaitanya+Bharathi+High+Tech+Heights+Apartment+CBIT+Colony+Attapur+Hyderabad+500048" target="_blank" rel="noopener">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fe07f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
-          <div><small>Office</small>LAXVIN Projects LLP<br>Flat No. 502, Chaitanya Bharathi High Tech Heights Apartment,<br>CBIT Colony, Near SNR Convention, Attapur,<br>Hyderabad – 500048, Telangana, India</div>
-        </a>
         <a class="c-item" href="mailto:info@laxvin.com">
           <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fe07f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
           <div><small>Email</small>info@laxvin.com</div>
@@ -558,21 +606,21 @@
   <div class="wrap">
     <div class="f-grid">
       <div>
-        <img src="assets/laxvin-logo-light.png" alt="LAXVIN Projects LLP">
+        <span class="logo"><img class="on-light" src="assets/brand/laxvin-logo.png" alt="LAXVIN Projects LLP"><img class="on-dark" src="assets/brand/laxvin-logo-light.png" alt="LAXVIN Projects LLP"></span>
         <p>Project management &amp; cost management consultants for infrastructure and building projects.</p>
         <p class="tagline">Delivering Cost Certainty. Driving Project Excellence.</p>
       </div>
       <div>
         <h4>Services</h4>
-        <ul><li><a href="#services">Project Management &amp; PMC</a></li><li><a href="#services">Cost Management &amp; Cost Consulting</a></li><li><a href="#services">Cost Planning, Estimation &amp; Budgeting</a></li><li><a href="#services">PMO Setup &amp; Project Governance</a></li><li><a href="#services">Design Management &amp; Value Engineering</a></li><li><a href="#services">Project Controls &amp; Contract Management</a></li></ul>
+        <ul><li><a href="services/project-management-pmc.html">Project Management &amp; PMC</a></li><li><a href="services/cost-management.html">Cost Management</a></li><li><a href="services/design-management.html">Design Management &amp; Value Engineering</a></li><li><a href="services/pmo-project-governance.html">PMO &amp; Project Governance</a></li><li><a href="services/project-controls.html">Project Controls</a></li><li><a href="services/contract-management.html">Contract Management</a></li></ul>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="#about">About</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#approach">Approach</a></li><li><a href="#how">How We Work</a></li></ul>
+        <ul><li><a href="#about">About</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#approach">Approach</a></li><li><a href="#why">Why LAXVIN</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>
-        <ul><li>Attapur, Hyderabad – 500048<br>Telangana, India</li><li><a href="mailto:info@laxvin.com">info@laxvin.com</a></li><li><a href="tel:+917780549149">+91 77805 49149</a></li></ul>
+        <ul><li><a href="mailto:info@laxvin.com">info@laxvin.com</a></li><li><a href="tel:+917780549149">+91 77805 49149</a></li></ul>
       </div>
     </div>
     <div class="f-bottom">
@@ -599,10 +647,16 @@
   // Active nav link
   const links = [...menu.querySelectorAll('a[href^="#"]:not(.btn)')];
   const secs = links.map(l => document.querySelector(l.getAttribute('href')));
-  const spy = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-  }), {rootMargin:'-45% 0px -50% 0px'});
-  secs.forEach(s => s && spy.observe(s));
+  // highlight the section whose top has passed 40% of the screen; none while the hero is in view
+  const spy = () => {
+    let cur = -1;
+    const line = innerHeight * 0.4;
+    secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top <= line) cur = i; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) cur = secs.length - 1;
+    if (scrollY < 40) cur = -1;
+    links.forEach((l, i) => l.classList.toggle('active', i === cur));
+  };
+  addEventListener('scroll', spy, {passive:true}); addEventListener('resize', spy); spy();
 
   // Reveal on scroll
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
